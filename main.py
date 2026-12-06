@@ -35,6 +35,8 @@ from contextlib import redirect_stdout
 
 # The entry itself: exactly one line of Python, no trailing newline
 # inside the string (the file gets one trailing newline on write).
+# Gate (verified 2026-12-06, local run): 112 chars, 1 line, UTF-8,
+# compiles, executes, prints 7 bars matching the data exactly.
 ENTRY = (
     "print('\\n'.join(f'{d:>3} {\"█\"*v}'for d,v in"
     "{'Mon':4,'Tue':9,'Wed':6,'Thu':11,'Fri':7,'Sat':13,'Sun':5}.items()))"
